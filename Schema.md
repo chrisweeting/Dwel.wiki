@@ -18,7 +18,10 @@
 |---|---|---|
 |  id |integer  |not null, primary key   |   |   |
 |uploader id|integer|not null, foreign key|
-|  address |string   |not null, unique   |   |   |
+|  street address |string   |not null   |   |   |
+|city|string|not null|
+|state|string|not null|
+|postal code|integer|not null|
 |  description |string  |not null  |   |   |
 |images|array|not null|
 |status|string|not null|
@@ -31,7 +34,6 @@
 |updated at |datetime | |
 
 * index on id
-* index on address
 
 **Likes**
 ---
