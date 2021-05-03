@@ -1,0 +1,59 @@
+**Users**
+-----
+|  column name | data type  |  details | 
+|---|---|---|
+|  id |integer  |not null, primary key   |   |   |
+|  email |string   |not null, unique   |   |   |
+|  password digest |string  |not null  |   |   |
+|session token|string|not null|
+|created at |datetime | |
+|updated at |datetime | |
+
+* index on email
+* index on session token
+
+**Listings**
+---
+|  column name | data type  |  details | 
+|---|---|---|
+|  id |integer  |not null, primary key   |   |   |
+|uploader id|integer|not null, foreign key|
+|  address |string   |not null, unique   |   |   |
+|  description |string  |not null  |   |   |
+|images|array|not null|
+|status|string|not null|
+|price|integer|not null|
+|type|string|not null|
+|sq ft|integer|not null|
+|lot size|integer||
+|year built|integer||
+|created at |datetime | |
+|updated at |datetime | |
+
+* index on id
+* index on address
+
+**Likes**
+---
+|  column name | data type  |  details | 
+|---|---|---|
+|  id |integer  |not null, primary key   |   |   |
+|  liker id |integer   |not null, foreign key   |   |   |
+|  listing id |integer  |not null, foreign key  |   |   |
+|created at |datetime | |
+|updated at |datetime | |
+
+* index on liker id
+* index on listing id
+
+**Searches**
+---
+|  column name | data type  |  details | 
+|---|---|---|
+|  id |integer  |not null, primary key   |   |   |
+|  user id |integer   |not null, foreign key   |   |   |
+|  query |string  |not null  |   |   |
+|created at |datetime | |
+|updated at |datetime | |
+
+* index on [id, user id]
