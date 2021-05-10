@@ -35,6 +35,8 @@
 
 * index on id
 
+```//status will show if a listing is "for sale", "for rent"```
+
 **Likes**
 ---
 |  column name | data type  |  details | 
