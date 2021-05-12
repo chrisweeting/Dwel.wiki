@@ -56,7 +56,16 @@
 |---|---|---|
 |  id |integer  |not null, primary key   |   |   |
 |  user id |integer   |not null, foreign key   |   |   |
-|  query |string  |not null  |   |   |
+|  street address |string   |   |   |   |
+|city|string||
+|state|string||
+|postal code|integer||
+|status|string||
+|price|integer||
+|type|string||
+|sq ft|integer||
+|lot size|integer||
+|year built|integer||
 |created at |datetime | |
 |updated at |datetime | |
 
