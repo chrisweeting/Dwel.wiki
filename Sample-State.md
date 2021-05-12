@@ -42,7 +42,16 @@
       1: {
         id: 1,
         userId: 2,
-        query: "%3A%7Bwest%3A-75.09317536596679%2Ceast"
+        streetAddress: null, 
+        city: "Corystad", 
+        state: null, 
+        postalCode: null,
+        status: "For Sale",
+        price: 200000,
+        type: "House",
+        sqft: 2000,
+        lotSize: null,
+        yearBuilt: 1970
       }
     },
     likes: {
