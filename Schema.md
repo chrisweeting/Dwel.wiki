@@ -23,7 +23,6 @@
 |state|string|not null|
 |postal code|integer|not null|
 |  description |string  |not null  |   |   |
-|images|array|not null|
 |status|string|not null|
 |price|integer|not null|
 |type|string|not null|
